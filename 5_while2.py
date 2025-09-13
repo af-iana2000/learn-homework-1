@@ -15,13 +15,19 @@
     
 """
 
-questions_and_answers = {}
+questions_and_answers = {
+    "Как дела?": "В целом неплохо", 
+    "Что делаешь?": "Пытаюсь программировать", 
+    "Какие планы на день?": "Работать",
+    "Какие у тебя увлечения?": "Музыка" 
+    }
 
 def ask_user(answers_dict):
-    """
-    Замените pass на ваш код
-    """
-    pass
+    try:
+       user_question = input('Задай свой вопрос ' )
+       print(answers_dict[user_question])
+    except KeyError:
+       print('У меня нет ответа на этот вопрос')
     
 if __name__ == "__main__":
     ask_user(questions_and_answers)

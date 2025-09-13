@@ -11,10 +11,12 @@
 """
 
 def hello_user():
-    """
-    Замените pass на ваш код
-    """
-    pass
+    try:
+        user_answer = ''
+        while user_answer != 'Хорошо':
+          user_answer = input('Как дела? ')
+    except KeyboardInterrupt:
+       print('Пока!')
     
 if __name__ == "__main__":
     hello_user()
